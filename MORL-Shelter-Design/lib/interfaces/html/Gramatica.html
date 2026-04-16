@@ -1,0 +1,48 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html><head>
+
+
+  
+  <script>
+		function callRubyNext(form) {
+			query = 'skp:get_gramatica@' + form.next.value;
+			window.location.href = query;
+		}
+		function callRubyBack(form) {
+			query = 'skp:get_gramatica@' + form.back.value;
+			window.location.href = query;
+		}
+	</script></head><body>
+<form name="myform" action="" method="get">
+ <div style="text-align: center;"> <font color="Black" face="Arial" size="10">Pr&aacute;ctica en Sketchup<br>
+ </font> </div><span style="font-size: 12pt; font-family: Times New Roman,Times,serif;">Antes de comenzar con el tutorial, vamos a ver la funcionalidad de cada uno de los botones de la <span style="">&nbsp;</span>barra de edici&oacute;n</span>:<br>
+  <br>
+  <img  alt="Barra" src="../../resources/tutorial/barra.PNG"><br>
+  <br>
+  
+  
+  <img style="width: 24px; height: 24px; font-family: Times New Roman,Times,serif;" alt="Configurar el número de piezas" src="../../resources/shade_icons/conf_max_piezas.png"><span style="font-family: Times New Roman,Times,serif;"> </span><span style="font-size: 12pt; font-family: Times New Roman,Times,serif;">Permite cambiar el número de piezas m&aacute;ximo</span><span style="font-family: Times New Roman,Times,serif;"></span><br style="font-family: Times New Roman,Times,serif;">
+  <img style="width: 24px; height: 24px; font-family: Times New Roman,Times,serif;" alt="Crecimiento vertical" src="../../resources/shade_icons/updown.png"><span style="font-family: Times New Roman,Times,serif;"> </span><span style="font-size: 12pt; font-family: Times New Roman,Times,serif;">Activa/desactiva la restricci&oacute;n de crecimiento vertical, de modo que las reglas que se apliquen hagan que el dise&ntilde; crezca verticalmente (no impide que crezca horizontalmente)</span><span style="font-family: Times New Roman,Times,serif;"></span><br style="font-family: Times New Roman,Times,serif;">
+  <img style="width: 24px; height: 24px; font-family: Times New Roman,Times,serif;" alt="Crecimiento horizontal" src="../../resources/shade_icons/leftright.png"><span style="font-family: Times New Roman,Times,serif;"> </span><span style="font-size: 12pt; font-family: Times New Roman,Times,serif;">Activa/desactiva la restricci&oacute;n, de crecimiento horizontal, de modo que las reglas que se apliquen hagan que el dise&ntilde; crezca horizontalmente (no impide que crezca verticalmente)</span><span style="font-family: Times New Roman,Times,serif;"></span><br style="font-family: Times New Roman,Times,serif;">
+  
+  <img style="width: 24px; height: 24px; font-family: Times New Roman,Times,serif;" alt="Aplicar regla" src="../../resources/shade_icons/apply_rule.png"><span style="font-family: Times New Roman,Times,serif;"> </span><span style="font-size: 12pt; font-family: Times New Roman,Times,serif;">Aplica una regla sobre el dise&ntilde;o</span><span style="font-family: Times New Roman,Times,serif;"></span><br style="font-family: Times New Roman,Times,serif;">
+  <img style="width: 24px; height: 24px; font-family: Times New Roman,Times,serif;" alt="Aplicar regla aleatoria" src="../../resources/shade_icons/execute_random.png"><span style="font-family: Times New Roman,Times,serif;"> </span><span style="font-size: 12pt; font-family: Times New Roman,Times,serif;">Aplica n reglas aleatorias sobre el dise&ntilde;o</span><span style="font-family: Times New Roman,Times,serif;"></span><br style="font-family: Times New Roman,Times,serif;">
+  <img style="width: 24px; height: 24px; font-family: Times New Roman,Times,serif;" alt="Aplicar n veces una regla" src="../../resources/shade_icons/execute_n.png"><span style="font-family: Times New Roman,Times,serif;"> </span><span style="font-size: 12pt; font-family: Times New Roman,Times,serif;">Aplica n veces una regla sobre el dise&ntilde;o</span><span style="font-family: Times New Roman,Times,serif;"></span><br style="font-family: Times New Roman,Times,serif;">
+  <img style="width: 24px; height: 24px; font-family: Times New Roman,Times,serif;" alt="Deshacer paso" src="../../resources/shade_icons/undo.png"><span style="font-family: Times New Roman,Times,serif;"> </span><span style="font-size: 12pt; font-family: Times New Roman,Times,serif;">Deshace la aplicación de la &uacute;ltima regla aplicada</span><span style="font-family: Times New Roman,Times,serif;"></span><br style="font-family: Times New Roman,Times,serif;">
+  <img style="width: 24px; height: 24px; font-family: Times New Roman,Times,serif;" alt="Deshacer comando" src="../../resources/shade_icons/undo_n.png"><span style="font-family: Times New Roman,Times,serif;"> </span><span style="font-size: 12pt; font-family: Times New Roman,Times,serif;">Deshace las operaciones realizadas con <img style="width: 24px; height: 24px; font-family: Times New Roman,Times,serif;" alt="Aplicar regla" src="../../resources/shade_icons/apply_rule.png"> <img style="width: 24px; height: 24px; font-family: Times New Roman,Times,serif;" alt="Aplicar n veces una regla" src="../../resources/shade_icons/execute_n.png"> <img style="width: 24px; height: 24px; font-family: Times New Roman,Times,serif;" alt="Aplicar regla aleatoria" src="../../resources/shade_icons/execute_random.png"></span><br style="font-family: Times New Roman,Times,serif;">
+  <img style="width: 24px; height: 24px; font-family: Times New Roman,Times,serif;" alt="Resetear" src="../../resources/shade_icons/reset.png"><span style="font-family: Times New Roman,Times,serif;"> </span><span style="font-size: 12pt; font-family: Times New Roman,Times,serif;">Carga de nuevo el dise&ntilde;o inicial</span><span style="font-family: Times New Roman,Times,serif;"></span><br style="font-family: Times New Roman,Times,serif;">
+  <img style="width: 24px; height: 24px; font-family: Times New Roman,Times,serif;" alt="Eliminar figuras" src="../../resources/shade_icons/delete_shape.png"><span style="font-family: Times New Roman,Times,serif;"> </span><span style="font-size: 12pt; font-family: Times New Roman,Times,serif;">Borra la figura o figuras que el usuario haya seleccionado</span><span style="font-family: Times New Roman,Times,serif;"></span><br style="font-family: Times New Roman,Times,serif;">
+  
+  <img style="width: 24px; height: 24px; font-family: Times New Roman,Times,serif;" alt="Mover axioma" src="../../resources/shade_icons/move_seed.png"><span style="font-family: Times New Roman,Times,serif;"> </span><span style="font-size: 12pt; font-family: Times New Roman,Times,serif;">Mueve el axioma (o la figura seleccionada) al sitio que el usuario le indique</span><br style="font-family: Times New Roman,Times,serif;">
+  <img style="width: 24px; height: 24px; font-family: Times New Roman,Times,serif;" alt="Añadir semilla" src="../../resources/shade_icons/add_seed.png"><span style="font-family: Times New Roman,Times,serif;"> </span><span style="font-size: 12pt; font-family: Times New Roman,Times,serif;">Añade una nueva figura en la posici&oacute;n en la que el usuario indique</span><span style="font-family: Times New Roman,Times,serif;"></span><br style="font-family: Times New Roman,Times,serif;">
+  
+  <img style="width: 24px; height: 24px; font-family: Times New Roman,Times,serif;" alt="Guarda el diseño" src="../../resources/shade_icons/save_design.png"><span style="font-family: Times New Roman,Times,serif;"> </span><span style="font-size: 12pt; font-family: Times New Roman,Times,serif;">Guarda nuestro dise&ntilde;o</span><span style="font-family: Times New Roman,Times,serif;"></span><br style="font-family: Times New Roman,Times,serif;">
+  <img style="width: 24px; height: 24px; font-family: Times New Roman,Times,serif;" alt="Abre un diseño" src="../../resources/shade_icons/open_design.png"><span style="font-family: Times New Roman,Times,serif;"> </span><span style="font-size: 12pt; font-family: Times New Roman,Times,serif;">Abre un dise&ntilde;o</span><span style="font-family: Times New Roman,Times,serif;"></span><br style="font-family: Times New Roman,Times,serif;">
+  
+  <img style="width: 24px; height: 24px; font-family: Times New Roman,Times,serif;" alt="Tutorial" src="../../resources/shade_icons/tutorial.png"><span style="font-family: Times New Roman,Times,serif;"> </span><span style="font-size: 12pt; font-family: Times New Roman,Times,serif;">Abre el tutorial actual</span><span style="font-family: Times New Roman,Times,serif;"></span><br style="font-family: Times New Roman,Times,serif;">
+  <br>
+  </font> </div><span style="font-size: 12pt; font-family: Times New Roman,Times,serif;">Una vez nos hemos hecho una idea de los botones disponibles en nuestro software, vamos a continuar con una breve introducción a la gram&aacute;tica de formas</span>.<br><br>
+  <div style="text-align: right;"><input name="next" value="Siguiente" onclick="callRubyNext(this.form)" align="right" type="button"> </div>
+</form>
+
+</body></html>

@@ -1,0 +1,49 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html><head>
+
+
+
+
+
+  
+  <script>
+		function callRubyNext(form) {
+			query = 'skp:get_gramatica@' + form.next.value;
+			window.location.href = query;
+		}
+		function callRubyBack(form) {
+			query = 'skp:get_gramatica@' + form.back.value;
+			window.location.href = query;
+		}
+</script></head>
+<body>
+<form name="myform" action="" method="get">
+	<div style="text-align: center;"> <font color="Black" face="Arial" size="10">Gram&aacute;ticas de formas<br></font> </div>
+	<br>
+	<p class="MsoNormal" style="margin-bottom: 12pt; text-align: justify;"><span style="font-size: 12pt;">Una <strong>gramática de formas</strong> es un formalismo que representa el pensamiento visual. Para ello, se utiliza un conjunto de reglas más un diseño inicial (una forma llamada axioma). Si la parte izquierda de alguna regla se encuentra en el dise&ntilde;o, entonces, se aplicar&aacute; dicha regla. Veamos un ejemplo:<o:p></o:p></span></p>
+	<div style="text-align: center;"><img  alt="Regla" src="../../resources/tutorial/gramatica.png"><br>
+	&nbsp;
+	</div>
+	<br>
+	<p class="MsoNormal" style="text-align: justify;"><span style="">En la parte izquierda tenemos una regla y en la derecha un axioma. Como el axioma coincide con la parte izquierda de la regla, la regla se puede aplicar y obtendríamos un nuevo diseño con dos cubos en la parte derecha. Ahora podríamos volver a aplicar la regla a este nuevo diseño, cualquiera de los dos cuadrados coincidir&iacute;a con la parte izquierda de la regla por lo que la regla sería nuevamente aplicable y tras su aplicaci&oacute;n se añadiría otro cuadrado al diseño. En la siguiente figura se puede observar un diseño al que se le ha aplicado sucesivamente la regla anterior: <o:p></o:p></span></p>
+	<div style="text-align: center;"><img  alt="Regla" src="../../resources/tutorial/axioma.png"><br>
+	&nbsp;
+	</div>
+	<br/>
+	<p class="MsoNormal" style="text-align: justify;"><span style="">Nuestro programa permitir&aacute; al usuario trabajar con cubos y dos reglas que &uacute;nicamente trabajar&aacute;n con transformaciones por traslaci&oacute;n y rotaci&oacute;n.<o:p></o:p></span></p>
+	<p class="MsoNormal" style="margin-bottom: 12pt; text-align: justify;"><span style="font-size: 12pt;">Para tener un mayor control sobre nuestra gram&aacute;tica, se ha permitido el uso de restricciones. Las restricciones disponibles son las siguientes:</span></p>
+	<ul>
+		<li><img style="width: 24px; height: 24px; font-family: Times New Roman,Times,serif;" alt="Limita el número de piezas" src="../../resources/shade_icons/conf_max_piezas.png"> Establece un n&uacute;mero m&aacute;ximo de piezas para nuestro dise&ntilde;o. Esta restricci&oacute;n est&aacute; siempre activa. Por defecto, el n&uacute;mero m&aacute;ximo de piezas es 800</li>
+		<li><img style="width: 24px; height: 24px; font-family: Times New Roman,Times,serif;" alt="Crecimiento horizontal" src="../../resources/shade_icons/leftright.png"> Al aplicar las reglas, la estructura ha de crecer en el plano horizontal</li>
+		<li><img style="width: 24px; height: 24px; font-family: Times New Roman,Times,serif;" alt="Crecimiento vertical" src="../../resources/shade_icons/updown.png"> Al aplicar las reglas, la estructura ha de crecer en el plano vertical</li>
+	</ul>
+	<p class="MsoNormal" style="margin-bottom: 12pt; text-align: justify;"><span style="font-size: 12pt;">Si tenemos alguna de estas restricciones activa, podremos consultarla en la parte inferior izquierda del espacio de trabajo. As&iacute; como el n&uacute;mero de piezas que hemos ido 
+	colocando en nuestro dise&ntilde;o. Adicionalmente, tambi&eacute;n existe una restricci&oacute;n de volumen que siempre estar&aacute; activada: la estructura ha de estar contenida en un volumen c&uacute;bico de seis metros de lado. </span></p>
+	<div style="text-align: center;"><img  alt="colinas" src="../../resources/tutorial/feedback.png"><br></div>
+	<br/>
+	<p class="MsoNormal" style="text-align: justify;"><span style="">Una vez introducido el concepto de gram&aacute;tica de formas y las posibles restricciones, podemos continuar realizando un peque&ntilde;o tutorial pr&aacute;ctico.<o:p></o:p></span></p>
+	<br/>
+	<div style="text-align: right;"> <input name="back" value="Atras" onclick="callRubyBack(this.form)" align="right" type="button"><input name="next" value="Siguiente" onclick="callRubyNext(this.form)" align="right" type="button"> </div>
+</form>
+
+</body></html>
